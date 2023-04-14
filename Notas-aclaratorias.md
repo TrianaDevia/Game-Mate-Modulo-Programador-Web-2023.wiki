@@ -5,5 +5,6 @@
 * Comision al que pertenece cada integrante:
     1.  TRIANA DEVIA Comision 4
     2.  MATIAS PEDRAZA Comision 4
+    3.  ORTIZ JÉSICA Comisión 4
 
  
