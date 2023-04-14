@@ -4,5 +4,6 @@
 * Ingreso de integrantes (por disolucion de sus respectivos grupos): 1. PEDRAZA MATIAS, 2. MARCELO, 3. EDUARDO.
 * Comision al que pertenece cada integrante:
     1.  TRIANA DEVIA Comision 4
+    2.  MATIAS PEDRAZA Comision 4
 
  
