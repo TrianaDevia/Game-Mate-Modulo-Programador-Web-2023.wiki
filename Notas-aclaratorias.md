@@ -6,5 +6,6 @@
     1.  TRIANA DEVIA Comision 4
     2.  MATIAS PEDRAZA Comision 4
     3.  ORTIZ JÉSICA Comisión 4
+    4. ROJAS OVIEDO MARCELO ALBERTO Comision 5
 
  
