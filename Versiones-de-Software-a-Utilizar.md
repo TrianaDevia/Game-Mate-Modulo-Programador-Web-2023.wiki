@@ -23,7 +23,7 @@ Guia de Instalacion : https://acceso.ispc.edu.ar/mod/book/view.php?id=47055&chap
 VERSION PARA WINDOWS : https://docs.djangoproject.com/en/4.2/topics/install/#installing-official-release
 ![image](https://user-images.githubusercontent.com/108030104/232343165-d82e9374-193c-4c8e-a379-41c458824289.png)
 
-6.      Angular : Instalar version estable del link dentro de Node: https://angular.io/cli
+6. Angular : Instalar version estable del link dentro de Node: https://angular.io/cli
 codigo de instalacion npm install -g @angular/cli
 
 
