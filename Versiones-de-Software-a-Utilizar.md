@@ -1,8 +1,8 @@
 Versiones De Software Para Proyecto “Game Mate” 2023.
 
 1.	NODE: 
-[NODE](https://nodejs.org/es)   VERSION 18.16.0 – RECOMENDADA.
-Como Instalar: [Instalacion](https://acceso.ispc.edu.ar/mod/book/view.php?id=47900&chapterid=5940)
+https://nodejs.org/es   VERSION 18.16.0 – RECOMENDADA.
+Como Instalar: https://acceso.ispc.edu.ar/mod/book/view.php?id=47900&chapterid=5940
 
 
 2.	MYSQL:
