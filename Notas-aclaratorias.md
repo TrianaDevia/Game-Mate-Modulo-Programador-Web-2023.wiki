@@ -10,6 +10,7 @@
     5.  GOMEZ ANDREA YANINA Comisión 2
     6.  PINTO VILLEGAS EDUARDO JOAQUIN Comisión 2
     7.  DEBORAT MELANIA AYALA ALMADA  Comisión 2
+* Se decide mejorar el Frontend de las páginas para que sean visualmente más atractivas
 
 
  
