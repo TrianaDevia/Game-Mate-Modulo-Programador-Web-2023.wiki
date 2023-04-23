@@ -6,6 +6,6 @@ Realizamos la primer reunión con todos los integrantes del grupo.Se lee la pres
 Realizamos la ceremonia con todos los miembros del equipo. Revisamos los avances correspondientes al Sprint 0, consideramos que los mismos han cumplido con las expectativas que nos propusimos en el Sprint Planning 1. 
 ## Retrospectiva Sprint 0
 Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron con sus tareas asignadas en tiempo y forma. Muy buena comunicación entre los mismos, excelente predisposición a trabajar en equipo y colaborar. :sparkling_heart: :clap: :muscle:
-## Se realiza la segunda reunión en equipo y se leen los puntos a tratar en el Sprint 1. Todos los integrantes realizan aportes que consideran enriquecedores para el proyecto.
-### Sprint Planning 2
-Realizamos la segunda reunión con todos los integrantes del grupo. En la misma revisamos los aportes correspondientes al Sprint 0 y decidimos comenzar a trabajar sobre los requerimientos del Sprint 1. Se piensan estrategias para terminar el Sprint a tiempo.
+## Sprint Planning 2
+Se realiza la segunda reunión con todos los integrantes del grupo. Se leen los puntos a tratar en el Sprint 1. Todos los integrantes realizan aportes que consideran enriquecedores para el proyecto. Se definen prioridades. Se enumeran herramientas para optimizar los tiempos.
+
