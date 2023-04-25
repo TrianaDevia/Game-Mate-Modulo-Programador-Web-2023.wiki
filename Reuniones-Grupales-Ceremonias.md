@@ -10,4 +10,4 @@ Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron
 Se realiza la segunda reunión con todos los integrantes del grupo. Se leen los puntos a tratar en el Sprint 1. Todos los integrantes realizan aportes que consideran enriquecedores para el proyecto. Se definen prioridades. Se enumeran herramientas para optimizar los tiempos.
 # Encuentros Diarios
 ## Daily meeting
-Diariamente se recuerda al equipo las distintas tareas al realizar en el sprint en curso. Discutimos sobre el mejor camino a seguir e intentamos solucionar las diferentes problemáticas que van surgiendo. Además, se trata sobre la planificación, presentamos documentación importante a tener en cuenta tanto del proyecto como del ISPC y actualizamos o progreso de la issues.
+Diariamente se recuerda al equipo las distintas tareas a realizar en el sprint en curso. Discutimos sobre el mejor camino a seguir e intentamos solucionar las diferentes problemáticas que van surgiendo. Además tratamos sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y actualizamos el progreso de la issues.
