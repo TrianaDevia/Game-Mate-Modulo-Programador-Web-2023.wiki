@@ -8,6 +8,8 @@ Realizamos la ceremonia con todos los miembros del equipo. Revisamos los avances
 Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron con sus tareas asignadas en tiempo y forma. Muy buena comunicación entre los mismos, excelente predisposición a trabajar en equipo y colaborar. :sparkling_heart: :clap: :muscle:
 ## Sprint Planning 2
 Se realiza la segunda reunión con todos los integrantes del grupo. Se leen los puntos a tratar en el Sprint 1. Todos los integrantes realizan aportes que consideran enriquecedores para el proyecto. Se definen prioridades. Se enumeran herramientas para optimizar los tiempos.
+# Viernes 28/04/23
+## Sprint Planning 3
 # Encuentros Diarios
 ## Daily meeting
 Diariamente se recuerda al equipo las distintas tareas a realizar en el sprint en curso. Discutimos sobre el mejor camino a seguir e intentamos solucionar las diferentes problemáticas que van surgiendo. Además tratamos sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y actualizamos el progreso de la issues.
