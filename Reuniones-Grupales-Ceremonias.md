@@ -68,7 +68,7 @@ Resolvimos  problema de codigo en Css para la page de contacto en cuanto al back
 
 
 # Viernes 05/05/23
-## Sprint Review Sprint 1
+## Sprint 1 Review 
 
 En este informe presentamos los logros de nuestro equipo durante el Sprint en relación a los objetivos establecidos. Se destacan los siguientes logros:
 
