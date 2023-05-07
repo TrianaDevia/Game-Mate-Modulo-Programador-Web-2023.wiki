@@ -1,5 +1,5 @@
 # Viernes 14/04/23
-## Sprint Planning Sprint 0 
+## Sprint Planning Sprint 0 (10/02/23 al 23/04/23)
 Realizamos la primer reunión con todos los integrantes del grupo.Se lee la presentación del proyecto integrador aclarando punto por punto y aportando ideas para cada sprint. En la misma, comentamos los detalles del proyecto del año pasado a los nuevos integrantes, evaluamos y decidimos los cambios que debemos realizar en dicho proyecto. Además asignamos equitativamente las tareas a realizar en el nuevo proyecto e-commerce, comentamos sobre las nuevas tecnologías a implementar en el mismo, la organización y prioridades a tener en cuenta para llevarlo a cabo en el tiempo estipulado.
 # Viernes 21/04/23
 ## Sprint Review Sprint 0
