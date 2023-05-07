@@ -1,5 +1,5 @@
 # Viernes 14/04/23
-## Sprint Planning Sprint 0
+## Sprint Planning Sprint 0 
 Realizamos la primer reunión con todos los integrantes del grupo.Se lee la presentación del proyecto integrador aclarando punto por punto y aportando ideas para cada sprint. En la misma, comentamos los detalles del proyecto del año pasado a los nuevos integrantes, evaluamos y decidimos los cambios que debemos realizar en dicho proyecto. Además asignamos equitativamente las tareas a realizar en el nuevo proyecto e-commerce, comentamos sobre las nuevas tecnologías a implementar en el mismo, la organización y prioridades a tener en cuenta para llevarlo a cabo en el tiempo estipulado.
 # Viernes 21/04/23
 ## Sprint Review Sprint 0
@@ -28,7 +28,7 @@ La retrospectiva del barco de vela ⛵️
 
 Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron con sus tareas asignadas en tiempo y forma. Muy buena comunicación entre los mismos, excelente predisposición a trabajar en equipo y colaborar. :sparkling_heart: :clap: :muscle:
 
-## Sprint Planning Sprint 1
+## Sprint Planning Sprint 1 (24/04/23 al 07/05/23)
 
 En este informe presentamos los logros de nuestro equipo durante el Sprint en relación a los objetivos establecidos. Se destacan los siguientes logros:
 
@@ -43,8 +43,8 @@ En cuanto a los próximos pasos, se planifica continuar trabajando en la impleme
 En conclusión, se destaca el esfuerzo y el compromiso del equipo en este Sprint, logrando un avance significativo en el proyecto.
 
 
-# Daily meeting: Lunes 24/04/23:
-Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
+# Daily meeting Sprint 1. Resumen  
+24/04/23 al 25:Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
 Creamos  un plan de acción con tareas claramente definidas y asignadas a cada miembro del equipo.
 Nos aseguramos de qué los miembros del equipo entendieran las herramientas, sus ventajas y usos.
 Comienza la migracion del Proyecto.
@@ -92,7 +92,7 @@ Preguntas abiertas de respuesta
 
 **Chicos este equipo es una :boom:. Gracias a todos! Scrum master**
 
-## Sprint Planning Sprint 2
+## Sprint Planning Sprint 2 (08/05/23 al 21/05/23)
 
 
 
