@@ -13,18 +13,27 @@ Se realiza la segunda reunión con todos los integrantes del grupo. Se leen los 
 # Viernes 05/05/23
 ## Sprint Review Sprint 1
 ## Retrospectiva Sprint 1
-La retrospectiva tres cerditos 🐷
+**La retrospectiva tres cerditos 🐷**
+
 Preguntas abiertas de respuesta
-Casa de paja: ¿Qué hemos construido que solo se mantiene unido, pero que podría volcarse en cualquier momento? 
+
+**Casa de paja:** ¿Qué hemos construido que solo se mantiene unido, pero que podría volcarse en cualquier momento? 
+
 * Nada en este Sprint! :clap: :muscle:
-Casa de madera: ¿Qué hemos construido que es relativamente estable pero que aún tiene margen de mejora? 
+
+**Casa de madera:** ¿Qué hemos construido que es relativamente estable pero que aún tiene margen de mejora? 
+
 * Código limpio
 * Buenas prácticas
-Casa de ladrillos: ¿Qué hemos construido que sea sólido como una roca? 
+
+**Casa de ladrillos:** ¿Qué hemos construido que sea sólido como una roca? 
+
 * Comunicación
 * Manejo de los tiempos
 * Compañerismo
-Chicos este equipo es una :boom:. Gracias a todos! Scrum master
+
+**Chicos este equipo es una :boom:. Gracias a todos! Scrum master**
+
 ## Sprint Planning Sprint 2
 # Encuentros Diarios
 ## Daily meeting
