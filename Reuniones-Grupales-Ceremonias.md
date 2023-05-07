@@ -33,6 +33,7 @@ Se realiza la segunda reunión con todos los integrantes del grupo. Se leen los 
 ## R Sprint 1
 # Viernes 05/05/23
 ## Sprint Review Sprint 1
+Realizamos la ceremonias con todos los integrantes del equipo. Se presenta el progreso realizado hasta el momento y concluimos que todas las tareas fueron completadas con éxito. Si bien surgieron algunos incidentes a la hora del desarrollo, la separación en componentes, módulos y el routing fue completada correctamente. Además, todos los esquemas/planificación del backend se encuentra listo para proceder con el siguiente sprint.
 ## Retrospectiva Sprint 1
 **La retrospectiva tres cerditos 🐷**
 
