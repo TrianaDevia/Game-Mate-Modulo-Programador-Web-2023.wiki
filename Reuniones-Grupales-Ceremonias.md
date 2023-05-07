@@ -14,7 +14,7 @@ La retrospectiva del barco de vela ⛵️
 
 🦈🧊 Tiburón/Iceberg: ¿A qué peligros u obstáculos nos enfrentamos?
 
-* 
+* Diferentes opiniones
 
 💨 Tailwind: ¿Qué nos impulsa hacia adelante?
 
