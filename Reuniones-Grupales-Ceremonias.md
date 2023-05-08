@@ -32,7 +32,7 @@ Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron
 
 
 
-# Daily meeting: 24/04/23 al  
+# Daily meeting: 24/04/23 al 25/04/23
 24/04/23 al 25:Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
 Creamos  un plan de acción con tareas claramente definidas y asignadas a cada miembro del equipo.
 Nos aseguramos de qué los miembros del equipo entendieran las herramientas, sus ventajas y usos.
@@ -52,7 +52,7 @@ Compartimos los puntos de vista sobre los aspecto fuertes del proyecto y los que
 
 # Daily meeting:  30/04/23 al 1/05/23:
 Reunion de URGENCIA:
-Eliminacion de la rama DEVELOP: Debido a un inconveniente en la rama. perdimos algunos commits e informacion subida a esa rama la cual fue restaurada al otro dia y se pudo continuar con el proyecto normalmente.
+Eliminacion de la rama DEVELOP: Debido a un inconveniente en la rama, perdimos algunos commits e informacion subida a esa rama la cual fue restaurada al otro dia y se pudo continuar con el proyecto normalmente.
 
 # Daily meeting:02/05/23 al 03/04/23:
 Se agregan productos a la tienda
