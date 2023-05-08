@@ -32,8 +32,8 @@ Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron
 
 Ceremonia realizada con todos los miembros del Equipo. Se leen los objetivos a cumplir en este Sprint. Se eligen las tareas con las que se va a trabajar,  las cuales se encuentran en el Product backlog correspondiente. Se dividen tareas equitativamente, siempre evaluando a través de FODA en lo que cada integrante puede desempeñarse de mejor manera.
 
-# Daily meeting: 24/04/23 al 25/04/23
-24/04/23 al 25:Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
+# Daily meeting: 24/04/23
+Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
 Creamos  un plan de acción con tareas claramente definidas y asignadas a cada miembro del equipo.
 Nos aseguramos de qué los miembros del equipo entendieran las herramientas, sus ventajas y usos.
 Comienza la migracion del Proyecto.
