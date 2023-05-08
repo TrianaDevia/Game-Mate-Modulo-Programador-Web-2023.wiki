@@ -32,7 +32,7 @@ Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron
 
 
 
-# Daily meeting Sprint 1. Resumen  
+# Daily meeting: 24/04/23 al  
 24/04/23 al 25:Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
 Creamos  un plan de acción con tareas claramente definidas y asignadas a cada miembro del equipo.
 Nos aseguramos de qué los miembros del equipo entendieran las herramientas, sus ventajas y usos.
