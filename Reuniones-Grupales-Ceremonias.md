@@ -119,6 +119,6 @@ Preguntas abiertas de respuesta
 
 
 
-# Encuentros Diarios
+# Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
-Los encuentro diarios se realizan a traces de WhatsApp, el equipo acuerda una hora y durante 15 minutos se recuerda al Team las distintas tareas a realizar en el sprint en curso. Se discute sobre el mejor camino a seguir y se intenta solucionar las diferentes problemáticas que van surgiendo. Además se trata sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y se actualiza el progreso de la issues.
+Los encuentro diarios se realizan a través de WhatsApp, el equipo acuerda una hora y durante 15 minutos se recuerda al Team las distintas tareas a realizar en el sprint en curso. Se discute sobre el mejor camino a seguir y se intenta solucionar las diferentes problemáticas que van surgiendo. Además se trata sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y se actualiza el progreso de la issues.
