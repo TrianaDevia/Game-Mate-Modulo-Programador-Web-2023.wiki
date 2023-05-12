@@ -31,18 +31,19 @@ Celebramos la ceremonia con el equipo completo. Todos los integrantes cumplieron
 ## Sprint Planning Sprint 1 (24/04/23 al 07/05/23)
 
 Ceremonia realizada con todos los miembros del Equipo. Se leen los objetivos a cumplir en este Sprint. Se eligen las tareas con las que se va a trabajar,  las cuales se encuentran en el Product backlog correspondiente. Se dividen tareas equitativamente, siempre evaluando a través de FODA en lo que cada integrante puede desempeñarse de mejor manera.
+## Daily meetings Sprint 1
 
-# Daily meeting: 24/04/23
+### Daily meeting: 24/04/23
 Nos aseguramos de que los objetivos del sprint  planteados en el Planning del 21/04/23 sean específicos,  alcanzables, y con un plazo de tiempo definido.
 Creamos  un plan de acción con tareas claramente definidas y asignadas a cada miembro del equipo.
 Nos aseguramos de qué los miembros del equipo entendieran las herramientas, sus ventajas y usos.
-Comienza la migracion del Proyecto.
+Comienza la migración del Proyecto.
 
-# Daily meeting:  26/04/23 al 27/04/23 : 
+### Daily meeting:  26/04/23 al 27/04/23 : 
 Definición de los componentes, orden y estructura de las páginas.
 Muestra de las imágenes y la estandarización del producto a comercializar:
 
-# Daily meeting: 28/04/23 al 29/04/23:
+### Daily meeting: 28/04/23 al 29/04/23:
 Eleccion de los productos a comercializar y el aspecto del código
 Se definen las imágenes que se utilizarán para promocionar el producto y nos seguramos de que estén en línea con la marca y el estilo del sitio.
 Se Establece una guía de estandarización que describe cómo deben utilizarse las imágenes y los elementos visuales en todo el sitio web y en la promoción del producto.
@@ -50,18 +51,18 @@ Se Resuelven  problemas de visualizacion de pages linkeadas en el footer, debido
 Compartimos los puntos de vista sobre los aspecto fuertes del proyecto y los que deben mejorar.
 
 
-# Daily meeting:  30/04/23 al 1/05/23:
+### Daily meeting:  30/04/23 al 1/05/23:
 Reunion de URGENCIA:
 Eliminacion de la rama DEVELOP: Debido a un inconveniente en la rama, perdimos algunos commits e informacion subida a esa rama la cual fue restaurada al otro dia y se pudo continuar con el proyecto normalmente.
 
-# Daily meeting:02/05/23 al 03/04/23:
+### Daily meeting:02/05/23 al 03/04/23:
 Se agregan productos a la tienda
 Se modifican secciones del nav , su código y se comprueba  que los enlaces del nav funcionen correctamente después de realizar las modificaciones.
 Trabajamos sobre los componentes y se resuelven todos los problemas de rutas
 Se resuelven dudas en la clase con respecto a los Módulos y Componentes de las secciones auth -  y cómo estructurar Login y Registro, se discute sobre el planteamiento del mismo a futuro
 
 
-# Daily meeting: 04/04/23:
+### Daily meeting: 04/04/23:
 
 Comprobamos el funcionamiento Responsive de la Pagina
 Resolvimos  problema de codigo en Css para la page de contacto en cuanto al background.
