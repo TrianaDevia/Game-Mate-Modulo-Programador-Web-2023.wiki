@@ -118,6 +118,12 @@ Preguntas abiertas de respuesta
 
 ## Sprint Planning Sprint 2 (08/05/23 al 21/05/23)
 
+## Daily meetings Sprint 2
+### Daily meeting: 08/05/23 al 09/05/23
+
+### Daily meeting: 10/05/23 al 12/05/23
+
+### Daily meeting: 13/05/23 al 14/05/23
 
 
 # Encuentros Diarios Aclaraciones Generales
