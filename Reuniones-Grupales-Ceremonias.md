@@ -118,6 +118,14 @@ Preguntas abiertas de respuesta
 
 ## Sprint Planning Sprint 2 (08/05/23 al 21/05/23)
 
+Realizamos la ceremonia con todos los miembros del equipo. Leemos en voz alta los objetivos a cumplir en esta etapa. Tratamos de asignarnos tareas de acuerdo a nuestras debilidades y fortalezas. Planeamos agilizar las mismas ya que contamos con poco tiempo para llevarlas a cabo. Decidimos ampliar contenidos de manera autodidacta.
+
+## Sprint 2 Review
+
+Ceremonia realizada con todos los miembros del equipo. Este Sprint a comparación de los demás fue arduo y costoso. Estuvimos al límite con los tiempos. Se presentaron errores que llevaron su tiempo solucionar. Hubo por momentos altibajos emocionales pero finalmente se pudieron lograr los objetivos.
+
+## Retrospectiva Sprint 2
+
 ## Daily meetings Sprint 2
 ### Daily meeting: 08/05/23 al 09/05/23
 
