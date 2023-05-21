@@ -161,6 +161,11 @@ Alegre: ¿Qué te hizo feliz?
 
 ### Daily meeting: 15/05/23 al 17/05/23
 
+Cracion Servicio Producto. Conflicto con migracion Django. Compilación Django. ABM. Reunión de emergencia conflicto con GIT.
+Bibliografia: 
+https://youtu.be/mQ0IUy_18mI
+https://youtu.be/jkdLRbrJj9M
+
 ### Daily meeting: 18/05/23 al 21/05/23
 
 Migración de clases. Base de datos. Conflicto con puertos. Compilación de Django. Reunión de emergencia Django. Reunión de emergencia para probar Data Binding.
