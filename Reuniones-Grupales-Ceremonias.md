@@ -145,6 +145,7 @@ Triste: ¿Qué te puso triste?
 ☹️ No sentirnos 100% satisfechos con los avances
 
 Alegre: ¿Qué te hizo feliz?
+
 😊 Compañerismo
 
 😊 Predisposición
