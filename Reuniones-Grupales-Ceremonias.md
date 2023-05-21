@@ -168,6 +168,10 @@ https://developers.mercadolibre.cl/es_ar/guia-para-producto
 
 https://desarrolloweb.com/articulos/crear-api-rest-json-server.html
 
+https://stackblitz.com/edit/angular-httpclinent?file=app%2Fapp.component.html
+
+https://youtu.be/TR4U96c1Q90
+
 ### Daily meeting: 10/05/23 al 12/05/23
 
 Instalación Django. Entorno virtual. Creación Json. Historias de usuarios.
