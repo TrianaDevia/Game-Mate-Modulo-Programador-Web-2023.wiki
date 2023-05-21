@@ -126,6 +126,25 @@ Ceremonia realizada con todos los miembros del equipo. Este Sprint a comparació
 
 ## Retrospectiva Sprint 2
 
+La retrospectiva "Mad Sad Glad" 😯
+
+Loco: ¿Qué te hizo enojar? 
+
+😡 No levantaba Django
+😡 No levantaba Json
+😡 Conflictos con puertos
+
+Triste: ¿Qué te puso triste?
+
+☹️ Poco tiempo para completar las tareas
+☹️ Buscar información y que la misma no resuelva los conflictos 
+☹️ No sentirnos 100% satisfechos con los avances
+
+Alegre: ¿Qué te hizo feliz?
+😊 Compañerismo
+😊 Predisposición
+😊 Motivación 
+
 ## Daily meetings Sprint 2
 ### Daily meeting: 08/05/23 al 09/05/23
 
