@@ -153,15 +153,39 @@ Alegre: ¿Qué te hizo feliz?
 😊 Motivación 
 
 ## Daily meetings Sprint 2
+
 ### Daily meeting: 08/05/23 al 09/05/23
+
+Elección de API de prueba. Propio Json? 
+
+Bibliografía:
+
+https://github.com/public-apis/public-apis
+
+https://github.com/public-apis/public-apis#shopping
+
+https://developers.mercadolibre.cl/es_ar/guia-para-producto
+
+https://desarrolloweb.com/articulos/crear-api-rest-json-server.html
 
 ### Daily meeting: 10/05/23 al 12/05/23
 
+Instalación Django. Entorno virtual. Creación Json. Historias de usuarios.
+
 ### Daily meeting: 13/05/23 al 14/05/23
+Reunión de emergencia (Refinement): Se aclaran conceptos y se detallan las tareas asignadas. Explicación ABM. Creación Servicio Tienda.
+
+Bibliografía:
+
+https://github.com/EduRePiN/ProyectoIntegrador_EduardoPinto
+
+https://developer.mozilla.org/es/docs/Learn/Server-side/Django/Admin_site
+
+https://www.youtube.com/watch?v=L5UyRmuGvME&t=651s
 
 ### Daily meeting: 15/05/23 al 17/05/23
 
-Cracion Servicio Producto. Conflicto con migracion Django. Compilación Django. ABM. Reunión de emergencia conflicto con GIT.
+Creación Servicio Producto. Conflicto con migración Django. Compilación Django. ABM. Reunión de emergencia conflicto con GIT.
 
 Bibliografia: 
 
