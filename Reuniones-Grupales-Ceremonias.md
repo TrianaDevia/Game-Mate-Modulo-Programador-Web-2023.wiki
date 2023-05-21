@@ -159,6 +159,12 @@ Alegre: ¿Qué te hizo feliz?
 
 ### Daily meeting: 13/05/23 al 14/05/23
 
+### Daily meeting: 15/05/23 al 17/05/23
+
+### Daily meeting: 18/05/23 al 21/05/23
+
+Migración de clases. Base de datos. Conflicto con puertos. Compilación de Django. Reunión de emergencia Django. Reunión de emergencia para probar Data Binding.
+
 
 # Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
