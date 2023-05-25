@@ -201,6 +201,10 @@ https://youtu.be/jkdLRbrJj9M
 
 Migración de clases. Base de datos. Conflicto con puertos. Compilación de Django. Reunión de emergencia Django. Reunión de emergencia para probar Data Binding.
 
+## Sprint Planning Sprint 3 (23/05/23 al 04/06/23)
+
+Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo el equipo de trabajo. Procedimos a leer los objetivos a cumplir en este sprint y a realizar la división de tareas. Quedamos en terminar de leer el material propuesto por la institución (completando el mismo de manera autodidacta) para empezar a trabajar en los objetivos que fueron asignados a cada uno.
+
 
 # Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
