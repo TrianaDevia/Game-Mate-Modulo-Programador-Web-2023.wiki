@@ -209,6 +209,17 @@ Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo
 
 ## Sprint 3 Review
 ## Retrospectiva Sprint 3
+Retrospectiva de DAKI (Dejar Agregar Mantener Mejorar) ✂️
+Preguntas abiertas de respuesta
+
+Drop: ¿Qué debemos dejar de lado?
+
+Agregar: ¿Qué debemos agregar?
+
+Conservar: ¿Qué debemos conservar?
+
+Mejorar: ¿Qué debemos mejorar?
+
 ## Daily meetings Sprint 3
 ### Daily meeting: 23/05 al 26/05
 Actualización project y wiki en Github. Creación de historias de usuarios y tareas. Visualización y elección de tareas del product backlog.
