@@ -201,11 +201,26 @@ https://youtu.be/jkdLRbrJj9M
 
 Migración de clases. Base de datos. Conflicto con puertos. Compilación de Django. Reunión de emergencia Django. Reunión de emergencia para probar Data Binding.
 
+# Domingo 22/05/23
+
 ## Sprint Planning Sprint 3 (23/05/23 al 04/06/23)
 
 Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo el equipo de trabajo. Procedimos a leer los objetivos a cumplir en este sprint y a realizar la división de tareas. Quedamos en terminar de leer el material propuesto por la institución (completando el mismo de manera autodidacta) para empezar a trabajar en los objetivos que fueron asignados a cada uno.
 
+## Sprint 3 Review
+## Retrospectiva Sprint 3
+## Daily meetings Sprint 3
+### Daily meeting: 23/05 al 26/05
+Actualización project y wiki en Github. Creación de historias de usuarios y tareas. Visualización y elección de tareas del product backlog.
+### Daily meeting: 27/05 al 29/05
+Registro y login formularios reactivos,  autenticación, validaciones. Creación de inputs. 
+### Daily meetings: 30/05 al 31/05
+Api Rest
 
+https://drive.google.com/file/d/1auoaxjWb_6HfQ-K-40s-2djVb2TBS7AK/view
+
+Registro validaciones password
+### Daily meeting: 01/06 al 03/06:
 # Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
 Los encuentro diarios se realizan a través de WhatsApp, el equipo acuerda una hora y durante 15 minutos se recuerda al Team las distintas tareas a realizar en el sprint en curso. Se discute sobre el mejor camino a seguir y se intenta solucionar las diferentes problemáticas que van surgiendo. Además se trata sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y se actualiza el progreso de la issues.
