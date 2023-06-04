@@ -232,6 +232,9 @@ https://drive.google.com/file/d/1auoaxjWb_6HfQ-K-40s-2djVb2TBS7AK/view
 
 Registro validaciones password
 ### Daily meeting: 01/06 al 03/06:
+Reunión de emergencia (02/06): No se podía acceder al panel de administración de Django
+https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
+
 # Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
 Los encuentro diarios se realizan a través de WhatsApp, el equipo acuerda una hora y durante 15 minutos se recuerda al Team las distintas tareas a realizar en el sprint en curso. Se discute sobre el mejor camino a seguir y se intenta solucionar las diferentes problemáticas que van surgiendo. Además se trata sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y se actualiza el progreso de la issues.
