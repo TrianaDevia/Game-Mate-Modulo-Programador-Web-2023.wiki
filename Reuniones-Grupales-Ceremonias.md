@@ -233,6 +233,7 @@ https://drive.google.com/file/d/1auoaxjWb_6HfQ-K-40s-2djVb2TBS7AK/view
 Registro validaciones password
 ### Daily meeting: 01/06 al 03/06:
 Reunión de emergencia (02/06): No se podía acceder al panel de administración de Django
+
 https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
 
 # Encuentros Diarios Aclaraciones Generales
