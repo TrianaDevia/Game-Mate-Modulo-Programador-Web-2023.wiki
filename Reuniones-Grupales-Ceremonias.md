@@ -208,17 +208,36 @@ Migración de clases. Base de datos. Conflicto con puertos. Compilación de Djan
 Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo el equipo de trabajo. Procedimos a leer los objetivos a cumplir en este sprint y a realizar la división de tareas. Quedamos en terminar de leer el material propuesto por la institución (completando el mismo de manera autodidacta) para empezar a trabajar en los objetivos que fueron asignados a cada uno.
 
 ## Sprint 3 Review
+# Lunes 05/06
 ## Retrospectiva Sprint 3
 Retrospectiva de DAKI (Dejar Agregar Mantener Mejorar) ✂️
 Preguntas abiertas de respuesta
 
 Drop: ¿Qué debemos dejar de lado?
 
+Esperar a que nos sirvan la información en bandeja. Deberemos buscar de forma autodidacta desde el inicio del Sprint la información necesaria para realizar las tareas 
+
 Agregar: ¿Qué debemos agregar?
+
+Buenas prácticas 
+
+Código limpio
+
+Mejor manejo de tiempos
 
 Conservar: ¿Qué debemos conservar?
 
+Solidaridad
+
+Compañerismo
+
+Buena voluntad
+
+Predisposición 
+
 Mejorar: ¿Qué debemos mejorar?
+
+Manejo de tiempos: No dejar a último momento las tareas
 
 ## Daily meetings Sprint 3
 ### Daily meeting: 23/05 al 26/05
