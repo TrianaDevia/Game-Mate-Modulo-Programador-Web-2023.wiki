@@ -213,11 +213,11 @@ Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo
 Retrospectiva de DAKI (Dejar Agregar Mantener Mejorar) ✂️
 Preguntas abiertas de respuesta
 
-Drop: ¿Qué debemos dejar de lado?
+Drop: ¿Qué debemos dejar de lado? :skull:
 
 Esperar a que nos sirvan la información en bandeja. Deberemos buscar de forma autodidacta desde el inicio del Sprint la información necesaria para realizar las tareas 
 
-Agregar: ¿Qué debemos agregar?
+Agregar: ¿Qué debemos agregar? :eyes:
 
 Buenas prácticas 
 
@@ -225,7 +225,7 @@ Código limpio
 
 Mejor manejo de tiempos
 
-Conservar: ¿Qué debemos conservar?
+Conservar: ¿Qué debemos conservar? :couple_with_heart:
 
 Solidaridad
 
@@ -235,7 +235,7 @@ Buena voluntad
 
 Predisposición 
 
-Mejorar: ¿Qué debemos mejorar?
+Mejorar: ¿Qué debemos mejorar? :alarm_clock:
 
 Manejo de tiempos: No dejar a último momento las tareas
 
