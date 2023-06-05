@@ -226,13 +226,23 @@ Actualización project y wiki en Github. Creación de historias de usuarios y ta
 ### Daily meeting: 27/05 al 29/05
 Registro y login formularios reactivos,  autenticación, validaciones. Creación de inputs. 
 ### Daily meetings: 30/05 al 31/05
+
 Api Rest
 
 https://drive.google.com/file/d/1auoaxjWb_6HfQ-K-40s-2djVb2TBS7AK/view
 
 Registro validaciones password
 ### Daily meeting: 01/06 al 03/06:
+
+Api Rest y Endpoints
+
 Reunión de emergencia (02/06): No se podía acceder al panel de administración de Django
+
+https://platzi.com/tutoriales/1104-python-2019/1406-creando-registro-de-usuario-e-inicio-de-sesion-con-django/
+
+https://developer.mozilla.org/es/docs/Learn/Server-side/Django/Authentication
+
+https://github.com/jeyfredc/Proyecto-Platzigram-Django#Clase-23-Formularios-en-Django
 
 https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
 
