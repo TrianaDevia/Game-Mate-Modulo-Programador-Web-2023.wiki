@@ -229,14 +229,20 @@ Registro y login formularios reactivos,  autenticación, validaciones. Creación
 
 Api Rest
 
+Registro validaciones password
+
+Bibliografia:
+
 https://drive.google.com/file/d/1auoaxjWb_6HfQ-K-40s-2djVb2TBS7AK/view
 
-Registro validaciones password
+
 ### Daily meeting: 01/06 al 03/06:
 
 Api Rest y Endpoints
 
 Reunión de emergencia (02/06): No se podía acceder al panel de administración de Django
+
+Bibliografía 
 
 https://platzi.com/tutoriales/1104-python-2019/1406-creando-registro-de-usuario-e-inicio-de-sesion-con-django/
 
