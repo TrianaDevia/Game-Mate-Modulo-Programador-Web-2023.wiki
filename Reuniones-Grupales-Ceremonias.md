@@ -245,6 +245,10 @@ https://developer.mozilla.org/es/docs/Learn/Server-side/Django/Authentication
 https://github.com/jeyfredc/Proyecto-Platzigram-Django#Clase-23-Formularios-en-Django
 
 https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
+### Daily meeting: 04/06
+Reunión de emergencia: Conexión con el backend
+
+Finalizacion Producto, Login
 
 # Encuentros Diarios Aclaraciones Generales
 ## Daily meeting
