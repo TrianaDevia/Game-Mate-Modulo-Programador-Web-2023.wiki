@@ -244,6 +244,11 @@ Manejo de tiempos: No dejar a último momento las tareas
 Actualización project y wiki en Github. Creación de historias de usuarios y tareas. Visualización y elección de tareas del product backlog.
 ### Daily meeting: 27/05 al 29/05
 Registro y login formularios reactivos,  autenticación, validaciones. Creación de inputs. 
+
+Bibliografía:
+
+https://angular.io/
+
 ### Daily meetings: 30/05 al 31/05
 
 Api Rest
