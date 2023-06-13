@@ -278,8 +278,8 @@ https://github.com/jeyfredc/Proyecto-Platzigram-Django#Clase-23-Formularios-en-D
 https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
 ### Daily meeting: 04/06
 Reunión de emergencia: Conexión con el backend
+Finalización producto, login.
 # Domingo 04/05/23
-Finalización producto, login
 ## Sprint Planning Sprint 4 (05/06/23 al 18/06/23) 
 Reunión con todo el equipo. Se lee en voz alta los requerimientos de este Sprint. Se dividen las tareas esta vez por sorteo para hacer mas dinámico el proyecto. Se nombran posibles opciones de plataformas de pago. Se brindan herramientas para no volver a cometer los mismos errores del Sprint anterior. 
 ## Sprint 4 Review
