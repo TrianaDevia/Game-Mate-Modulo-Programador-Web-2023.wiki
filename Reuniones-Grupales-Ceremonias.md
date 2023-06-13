@@ -208,6 +208,7 @@ Migración de clases. Base de datos. Conflicto con puertos. Compilación de Djan
 Realizamos la ceremonia a treves de la plataforma de videollamadas MEET con todo el equipo de trabajo. Procedimos a leer los objetivos a cumplir en este sprint y a realizar la división de tareas. Quedamos en terminar de leer el material propuesto por la institución (completando el mismo de manera autodidacta) para empezar a trabajar en los objetivos que fueron asignados a cada uno.
 
 ## Sprint 3 Review
+El grupo coincide que este Sprint fue largo y dificultoso. Se estuvo al limite con los tiempos de entrega. Se habla de no volver a cometer los mismos errores. A pesar de las dificultades se logra cumplir con los requerimientos.
 # Lunes 05/06
 ## Retrospectiva Sprint 3
 Retrospectiva de DAKI (Dejar Agregar Mantener Mejorar) ✂️
@@ -277,9 +278,38 @@ https://github.com/jeyfredc/Proyecto-Platzigram-Django#Clase-23-Formularios-en-D
 https://docs.hektorprofe.net/django/api-django-rest/sistema-autenticacion-registro/
 ### Daily meeting: 04/06
 Reunión de emergencia: Conexión con el backend
+# Domingo 04/05/23
+Finalización producto, login
+## Sprint Planning Sprint 4 (05/06/23 al 18/06/23) 
+Reunión con todo el equipo. Se lee en voz alta los requerimientos de este Sprint. Se dividen las tareas esta vez por sorteo para hacer mas dinámico el proyecto. Se nombran posibles opciones de plataformas de pago. Se brindan herramientas para no volver a cometer los mismos errores del Sprint anterior. 
+## Sprint 4 Review
 
-Finalizacion Producto, Login
+## Retrospectiva Sprint 4
+
+La retrospectiva del Estrella del Mar ⭐️
+
+Preguntas abiertas de respuesta
+
+Conservar: [Opcional: mirar el último sprint/semanas] ¿Qué debemos conservar?
+
+Detener: ¿Con qué debemos detenernos?
+
+Inicio: ¿por dónde debemos empezar?
+
+Más: ¿De qué deberíamos hacer más?
+
+Menos: ¿Qué deberíamos hacer menos?
+
+## Daily meeting Sprint 4 del 05/06/23 al 18/06/23
+
+### Daily meeting del 05/06/23 al 07/06/23
+
+### Daily meeting del 08/06/23 al 10/06/23
+
+### Daily meeting del 11/06/23 al 13/06/23
+
+### Daily meeting del 14/06/23 al 18/06/23
+
 
 # Encuentros Diarios Aclaraciones Generales
-## Daily meeting
 Los encuentro diarios se realizan a través de WhatsApp, el equipo acuerda una hora y durante 15 minutos se recuerda al Team las distintas tareas a realizar en el sprint en curso. Se discute sobre el mejor camino a seguir y se intenta solucionar las diferentes problemáticas que van surgiendo. Además se trata sobre la planificación, presentación de documentación importante a tener en cuenta tanto del proyecto como del ISPC y se actualiza el progreso de la issues.
