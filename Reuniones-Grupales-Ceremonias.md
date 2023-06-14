@@ -308,14 +308,23 @@ Menos: ¿Qué deberíamos hacer menos?
 
 ### Daily meeting del 11/06/23 al 13/06/23
 Consulta de los datos y la estructura en Django
+
 Permisos en las vistas
+
 Reunión de emergencia: Datos Registro, conexión Front con el Back
+
 Registro exitoso
+
 Proveedor Categoría se mantienen?
+
 Plataforma Mercado Pago desde el backend
-Permisos productos
+
+Permisos producto
+
 Plataforma Mercado Pago desde el Front
+
 Bibliografia:
+
 https://www.mercadopago.com.ar/developers/es
 
 ### Daily meeting del 14/06/23 al 18/06/23
