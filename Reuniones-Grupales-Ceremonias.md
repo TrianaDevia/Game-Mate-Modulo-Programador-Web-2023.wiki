@@ -307,7 +307,10 @@ Menos: ¿Qué deberíamos hacer menos?
 ### Daily meeting del 08/06/23 al 10/06/23
 
 ### Daily meeting del 11/06/23 al 13/06/23
+
 Consulta de los datos y la estructura en Django
+
+Prueba Paypal
 
 Permisos en las vistas
 
@@ -328,6 +331,8 @@ Bibliografia:
 https://www.mercadopago.com.ar/developers/es
 
 https://github.com/Geffrerson7/API-MERCADOPAGO-DJANGO/tree/main/backenddjango
+
+https://github.com/divanov11/django-paypal/blob/master/base/views.py
 
 ### Daily meeting del 14/06/23 al 18/06/23
 Credenciales Mercado Pago
