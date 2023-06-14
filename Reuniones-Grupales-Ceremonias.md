@@ -327,6 +327,8 @@ Bibliografia:
 
 https://www.mercadopago.com.ar/developers/es
 
+https://github.com/Geffrerson7/API-MERCADOPAGO-DJANGO/tree/main/backenddjango
+
 ### Daily meeting del 14/06/23 al 18/06/23
 Credenciales Mercado Pago
 Página Mi perfil 
