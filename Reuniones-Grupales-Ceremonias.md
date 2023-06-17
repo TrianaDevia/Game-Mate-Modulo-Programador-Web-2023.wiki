@@ -338,6 +338,7 @@ https://github.com/divanov11/django-paypal/blob/master/base/views.py
 ### Daily meeting del 14/06/23 al 18/06/23
 Credenciales Mercado Pago
 Página Mi perfil 
+Reunión de emergencia para ultimar detalles
 
 
 # Encuentros Diarios Aclaraciones Generales
