@@ -307,25 +307,7 @@ Menos: ¿Qué deberíamos hacer menos?
 ### Daily meeting del 08/06/23 al 10/06/23
 
 ### Daily meeting del 11/06/23 al 13/06/23
-Prueba plataforma de pago Ualá
-
-Consulta de los datos y la estructura en Django
-
-Prueba Paypal
-
-Permisos en las vistas
-
-Reunión de emergencia: Datos Registro, conexión Front con el Back
-
-Registro exitoso
-
-Proveedor Categoría se mantienen?
-
-Plataforma Mercado Pago desde el backend
-
-Permisos producto
-
-Plataforma Mercado Pago desde el Front
+Prueba plataforma de pago Ualá. Consulta de los datos y la estructura en Django. Prueba Paypal. Permisos en las vistas. Reunión de emergencia: Datos Registro, conexión Front con el Back. Registro exitoso. Proveedor Categoría se mantienen?. Plataforma Mercado Pago desde el backend. Permisos producto. Plataforma Mercado Pago desde el Front
 
 Bibliografia:
 
