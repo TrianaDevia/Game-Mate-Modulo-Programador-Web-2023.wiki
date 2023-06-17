@@ -336,9 +336,25 @@ https://github.com/Geffrerson7/API-MERCADOPAGO-DJANGO/tree/main/backenddjango
 https://github.com/divanov11/django-paypal/blob/master/base/views.py
 
 ### Daily meeting del 14/06/23 al 18/06/23
+Reunión para corrección de url: https://meet.google.com/rvv-bihj-ggv 
+
+Reunión para tratar JWT: https://meet.google.com/azh-evss-cyq
+
 Credenciales Mercado Pago
+
 Página Mi perfil 
-Reunión de emergencia para ultimar detalles
+
+Reunión de emergencia para ultimar detalles: https://meet.google.com/hao-mepf-vaa
+
+Bibliografía:
+
+https://coffeebytes.dev/django-rest-framework-y-jwt-para-autenticar-usuarios/
+
+https://www.django-rest-framework.org/api-guide/permissions/
+
+https://coffeebytes.dev/login-con-django-rest-framework-drf/
+
+
 
 
 # Encuentros Diarios Aclaraciones Generales
