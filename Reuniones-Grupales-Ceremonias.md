@@ -283,22 +283,22 @@ Finalización producto, login.
 ## Sprint Planning Sprint 4 (05/06/23 al 18/06/23) 
 Reunión con todo el equipo. Se lee en voz alta los requerimientos de este Sprint. Se dividen las tareas esta vez por sorteo para hacer mas dinámico el proyecto. Se nombran posibles opciones de plataformas de pago. Se brindan herramientas para no volver a cometer los mismos errores del Sprint anterior. 
 ## Sprint 4 Review
-
+Ceremonia realizada con todos los miembros del equipo. Todos los integrantes coinciden con que fue el Sprint mas sacrificado en varios aspectos. Siempre se mantuvo la autoestima del equipo. Muy acotados los tiempos para llegar a los goals propuestos. Excelente comunicación y muchísima solidaridad entre compañeros.
 ## Retrospectiva Sprint 4
 
 La retrospectiva del Estrella del Mar ⭐️
 
 Preguntas abiertas de respuesta
 
-Conservar: [Opcional: mirar el último sprint/semanas] ¿Qué debemos conservar?
+Conservar: [Opcional: mirar el último sprint/semanas] ¿Qué debemos conservar? Compañerismo, solidaridad, comunicación, liderazgo, ambición. 
 
-Detener: ¿Con qué debemos detenernos?
+Detener: ¿Con qué debemos detenernos? Miedo.
 
-Inicio: ¿por dónde debemos empezar?
+Inicio: ¿por dónde debemos empezar? Comprobación del estado del equipo.
 
-Más: ¿De qué deberíamos hacer más?
+Más: ¿De qué deberíamos hacer más? Ser mas autodidactas.
 
-Menos: ¿Qué deberíamos hacer menos?
+Menos: ¿Qué deberíamos hacer menos? Perder el tiempo.
 
 ## Daily meeting Sprint 4 del 05/06/23 al 18/06/23
 
