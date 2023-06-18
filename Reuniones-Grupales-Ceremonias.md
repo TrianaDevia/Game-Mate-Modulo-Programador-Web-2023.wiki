@@ -310,6 +310,7 @@ Bibliografia:
 https://www.youtube.com/watch?v=yOI4j8ZUH-o
 ### Daily meeting del 08/06/23 al 10/06/23
 Reunión porque una compañera tenia problemas en su local: https://meet.google.com/udq-icqy-kig y https://meet.google.com/vhq-sxcb-juq y https://meet.google.com/uav-eqzv-jhr
+
 Endpoints
 
 ### Daily meeting del 11/06/23 al 13/06/23
